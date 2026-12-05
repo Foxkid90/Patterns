@@ -131,11 +131,10 @@ public class DataGenerator {
 
         public static UserInfo generateUser(String Locale) {
             faker = new Faker(new Locale(Locale));
-            UserInfo user = new UserInfo(
+            return new UserInfo(
                     generateCity(),
                     generateName(faker),
                     generatePhone(faker));
-            return user;
         }
     }
 
